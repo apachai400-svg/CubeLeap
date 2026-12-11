@@ -1,0 +1,5 @@
+fov=726.9482888751561
+sens=9.08289956457821
+quality=1
+time_flow=1
+time_val=8.51
